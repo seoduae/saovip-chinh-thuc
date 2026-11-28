@@ -1,14 +1,15 @@
-# SAOVIP (SaoVip Club) — Cổng Tra Cứu Link Vào & Tải App 2026
+# Danh Mục Tài Nguyên Tham Khảo Web #01 (2026)
 
-Trang tổng hợp thông tin chính thức về SAOVIP năm 2026, giúp người dùng tìm đúng đường dẫn truy cập, phân biệt bản tải SAOVIP APK cho Android / iOS và tránh nhầm lẫn với các kết quả không liên quan.
+Danh mục liên kết tài nguyên tra cứu và hướng dẫn trực tuyến #01, cập nhật tháng 11/2026.
 
-- **Trang GitHub Pages:** https://seoduae.github.io/saovip-chinh-thuc/
+## Liên kết nguồn
 
-## Liên kết tra cứu SAOVIP 2026
-
-- [Trang chủ thông tin SAOVIP (Official Hub)](https://thuvienpc.com/) — Trang chủ tổng hợp hướng dẫn đăng ký, đăng nhập, nạp rút và đánh giá độ uy tín SAOVIP.
-- [SAOVIP Link Mới 2026 & Tải App (Funnel)](https://hoctaplongan.com/) — Cập nhật SAOVIP link mới, đường dẫn dự phòng và cách cài đặt ứng dụng di động.
-- [SAOVIP Link Mới Nhất](https://hoctaplongan.com/saovip-link-moi.html) — Hướng dẫn nhận diện thông báo đổi link SAOVIP mới nhất.
-- [Tải SAOVIP APK / iOS](https://hoctaplongan.com/tai-saovip.html) — Kiểm tra nguồn tải SAOVIP cho điện thoại Android và iPhone.
-- [Link Vào SAOVIP & Đăng Ký](https://thuvienpc.com/huong-dan/link-vao-saovip/) — Cách kiểm tra trang đích SAOVIP trước khi đăng nhập.
-- [Hướng Dẫn Đăng Ký SAOVIP](https://thuvienpc.com/huong-dan/saovip-dang-ky/) — Các bước điền biểu mẫu tạo tài khoản SAOVIP an toàn.
+- [SAOVIP link mới](https://hoctaplongan.com/) — Trang tổng hợp cập nhật đường dẫn mới nhất và hướng dẫn truy cập ổn định.
+- [SAOVIP](https://thuvienpc.com/) — Cổng thông tin hướng dẫn đăng ký, đăng nhập, nạp rút tiền và đánh giá độ uy tín.
+- [tải SAOVIP](https://hoctaplongan.com/tai-saovip.html) — Hướng dẫn kiểm tra tệp cài đặt cho thiết bị di động Android và iOS.
+- [SAOVIP link mới 2026](https://hoctaplongan.com/saovip-link-moi.html) — Cách nhận diện thông báo đổi đường dẫn mới tránh nhầm trang lạ.
+- [SAOVIP APK](https://hoctaplongan.com/saovip-apk.html) — Kiểm tra tệp cài đặt APK dành cho hệ điều hành Android.
+- [SAOVIP iOS](https://hoctaplongan.com/saovip-ios.html) — Hướng dẫn kiểm tra nguồn cài đặt trên thiết bị Apple.
+- [link vào SAOVIP](https://thuvienpc.com/huong-dan/link-vao-saovip/) — Cách đối chiếu trang đích trước khi nhập thông tin tài khoản.
+- [SAOVIP đăng ký](https://thuvienpc.com/huong-dan/saovip-dang-ky/) — Hướng dẫn điền biểu mẫu tạo tài khoản mới từng bước.
+- [SAOVIP có uy tín không](https://thuvienpc.com/danh-gia/saovip-co-uy-tin-khong/) — Các căn cứ để tự đánh giá thông tin công khai.
