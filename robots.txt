@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seoduae.github.io/saovip-chinh-thuc/sitemap.xml
